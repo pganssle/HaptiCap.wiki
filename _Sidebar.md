@@ -1,1 +1,0 @@
-* [HaptiCapMag Overview](https://github.com/pganssle/HaptiCap/wiki)
