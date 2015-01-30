@@ -35,5 +35,6 @@ The most striking thing about wearing the hat all the time, however, is that I'm
 I can generally get a sense of which direction is north, but it's very hard to trust with that much interference. Overall, I worry that the prevalence of ferromagnetic materials in modern life is interfering with my brain's ability to interpret the sensations from the compass as truly "north", because when north is a counter-intuitive direction I seem to automatically assume it's because I'm near something ferromagnetic, though very frequently it's actually counter-intuitive just because I still haven't developed a strong sense for my absolute direction yet. I may be able to fix these problems by adding an accelerometer to the hat and indicating if there's a particularly strange inclination to the magnetization.
 
 #### Footnotes
-1.<a href="#ref1" name="fnote1">^</a> Though in fact we have [many more than 5 senses](https://en.wikipedia.org/wiki/Sense#Non-traditional_senses) already.
-2.<a href="#ref2" name="fnote2">^</a> Any phone battery should work, I used batteries from my [HTC Evo 4G](http://www.amazon.com/Sprint-Extended-Battery-Charger-Incredible/dp/B004RXIL1G?tag=thefireguides-20), but you may be able to get a better deal by surfing around eBay for old phone batteries with chargers.
+1. <a href="#ref1" name="fnote1">^</a> Though in fact we have [many more than 5 senses](https://en.wikipedia.org/wiki/Sense#Non-traditional_senses) already.
+
+2. <a href="#ref2" name="fnote2">^</a> Any phone battery should work, I used batteries from my [HTC Evo 4G](http://www.amazon.com/Sprint-Extended-Battery-Charger-Incredible/dp/B004RXIL1G?tag=thefireguides-20), but you may be able to get a better deal by surfing around eBay for old phone batteries with chargers.
